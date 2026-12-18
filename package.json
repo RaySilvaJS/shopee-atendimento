@@ -1,0 +1,20 @@
+{
+  "name": "shopee-atendimento-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot local de atendimento Shopee Express com Baileys e armazenamento JSON",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/bot.js && node --check src/fluxo.js && node --check src/storage.js && node --check src/system-info.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.2.4",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

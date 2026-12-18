@@ -1,0 +1,85 @@
+[
+  {
+    "jid": "17862953537655@lid",
+    "nome": "Loura",
+    "etapa": "cnpj",
+    "ultimaInteracao": "2026-12-18T15:31:53.956Z",
+    "concluido": false,
+    "criadoEm": "2026-12-18T15:31:53.961Z",
+    "lembretesNaEtapa": 1,
+    "ultimoLembreteEm": "2026-12-18T15:45:10.141Z",
+    "atualizadoEm": "2026-12-18T15:45:10.489Z"
+  },
+  {
+    "jid": "274796587831390@lid",
+    "telefone": "558582386942",
+    "nome": ".",
+    "etapa": "agendado",
+    "ultimaInteracao": "2026-12-18T16:00:21.519Z",
+    "lembretesNaEtapa": 0,
+    "concluido": true,
+    "criadoEm": "2026-12-18T15:49:05.367Z",
+    "ultimoLembreteEm": "2026-12-18T15:59:10.402Z",
+    "atualizadoEm": "2026-12-18T16:00:21.527Z",
+    "cnpjAtivo": "Sim",
+    "faturamento": "Menos de R$ 5.000",
+    "preferenciaContato": "Agendar",
+    "dataAgendamento": "2026-12-19",
+    "faixa": "13:00 até 15:00",
+    "horariosDisponiveis": [
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30"
+    ],
+    "horarioAgendado": "13:00"
+  },
+  {
+    "jid": "247845969989789@lid",
+    "telefone": "558781023239",
+    "nome": "Luesley Santos",
+    "etapa": "contato",
+    "ultimaInteracao": "2026-12-18T16:52:15.706Z",
+    "lembretesNaEtapa": 1,
+    "concluido": false,
+    "criadoEm": "2026-12-18T16:04:10.775Z",
+    "atualizadoEm": "2026-12-18T17:02:41.533Z",
+    "ultimoLembreteEm": "2026-12-18T17:02:41.358Z",
+    "cnpjAtivo": "Sim",
+    "faturamento": "Menos de R$ 5.000"
+  },
+  {
+    "jid": "77881111793793@lid",
+    "telefone": "558585357807",
+    "nome": "sousaluciene1509@gmail.co",
+    "etapa": "agendado",
+    "ultimaInteracao": "2026-12-18T16:45:23.478Z",
+    "lembretesNaEtapa": 0,
+    "concluido": true,
+    "criadoEm": "2026-12-18T16:19:21.059Z",
+    "ultimoLembreteEm": "2026-12-18T16:29:40.904Z",
+    "atualizadoEm": "2026-12-18T16:45:23.490Z",
+    "cnpjAtivo": "Sim",
+    "faturamento": "Menos de R$ 5.000",
+    "preferenciaContato": "Agendar",
+    "dataAgendamento": "2026-12-18",
+    "faixa": "13:00 até 15:00",
+    "horariosDisponiveis": [
+      "14:00",
+      "14:30"
+    ],
+    "horarioAgendado": "14:30"
+  },
+  {
+    "jid": "113216109736181@lid",
+    "telefone": "557197170628",
+    "nome": "Amanda Oliveira 😍",
+    "etapa": "sem_cnpj",
+    "ultimaInteracao": "2026-12-18T20:23:05.553Z",
+    "lembretesNaEtapa": 0,
+    "concluido": true,
+    "criadoEm": "2026-12-18T20:17:04.902Z",
+    "cnpjAtivo": "Não",
+    "atualizadoEm": "2026-12-18T20:23:05.559Z"
+  }
+]
